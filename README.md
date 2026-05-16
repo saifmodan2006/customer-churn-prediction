@@ -1,34 +1,49 @@
-<<<<<<< HEAD
-# customer-churn-prediction
-=======
 # Customer Churn Prediction
 
-This repository contains a Jupyter Notebook that demonstrates a customer churn prediction workflow using common Python data-science libraries. The notebook includes data loading, exploratory data analysis, feature engineering, model training, evaluation, and basic model interpretation.
+A concise Jupyter Notebook project demonstrating a customer churn prediction workflow. The notebook covers data loading, exploratory data analysis (EDA), feature engineering, model training, evaluation, and basic interpretation.
 
-Contents
-- `customer-churn-prediction.ipynb` — main analysis and modeling notebook.
+Repository contents
+- `customer-churn-prediction.ipynb` — primary notebook with the full analysis and modeling pipeline.
 
-Getting started
-1. Install Python 3.8+ and create a virtual environment (recommended).
-2. Install dependencies. At minimum, you will need `pandas`, `numpy`, `scikit-learn`, `matplotlib`, and `seaborn`. Example:
+Requirements
+- Python 3.8 or newer
+- pandas, numpy, scikit-learn, matplotlib, seaborn, jupyterlab (or notebook)
+
+Quick start
+1. Create and activate a virtual environment:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate   # or `.venv\Scripts\activate` on Windows
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+# Windows CMD
+.venv\Scripts\activate.bat
+# macOS / Linux
+source .venv/bin/activate
+```
+
+2. Install minimal dependencies:
+
+```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyterlab
 ```
 
-3. Open the notebook:
+3. Launch Jupyter and open the notebook:
 
 ```bash
 jupyter lab
-# then open customer-churn-prediction.ipynb in the browser
+# or
+jupyter notebook
 ```
 
 Notes
-- This README was added locally and committed without removing or modifying existing files. No local files were deleted.
-- If you use GitHub authentication (PAT or SSH key), ensure your credentials are set up before pushing.
+- This change only updates the `README.md` file. No existing project files were deleted or modified.
+- If you plan to push to GitHub from this machine, ensure your Git credentials or SSH keys are configured.
+
+Suggested next steps
+- Add a `requirements.txt` or `environment.yml` for reproducible installs.
+- Optionally add a `LICENSE` and brief `CONTRIBUTING.md` if you want others to contribute.
 
 License
-- No license specified. Add a `LICENSE` file if you want to set terms for reuse.
->>>>>>> 8d158d7 (Add README)
+- No license specified.
+
